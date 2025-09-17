@@ -1,0 +1,16 @@
+{
+  "name": "@veltrex/db",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "./index.ts",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "scripts": {
+    "lint": "echo \"No linting configured yet\"",
+    "test": "echo \"No tests configured yet\""
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}

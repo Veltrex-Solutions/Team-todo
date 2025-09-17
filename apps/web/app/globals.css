@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #FCFCFD;
+  --surface: #FFFFFF;
+  --text: #0F1728;
+  --muted: #6B7280;
+  --primary: #2A6EF2;
+  --success: #17B26A;
+  --warning: #F79009;
+  --danger: #E5484D;
+  --divider: #ECEEF2;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html,
+body {
+  max-width: 100vw;
+  overflow-x: hidden;
+}
+
+body {
+  color: var(--text);
+  background: var(--bg);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+@layer components {
+  .card {
+    @apply rounded-2xl border border-divider bg-surface shadow-sm;
+  }
+
+  .divider {
+    @apply h-px bg-divider;
+  }
+}
